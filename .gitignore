@@ -1,0 +1,6 @@
+﻿
+ai-service/.env
+.env
+*.pyc
+__pycache__/
+ai-service/data/chroma_db/chroma.sqlite3
