@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI-HRMS Email Templates Preview</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+      background-color: #f0f0f0;
+      padding: 40px 20px;
+      margin: 0;
+    }
+    .preview-container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .preview-header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    .preview-header h1 {
+      font-size: 32px;
+      color: #121212;
+      margin: 0 0 10px 0;
+    }
+    .preview-header p {
+      font-size: 16px;
+      color: #737373;
+    }
+    .templates-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(600px, 1fr));
+      gap: 40px;
+      margin-bottom: 40px;
+    }
+    .template-section {
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    .template-title {
+      font-size: 20px;
+      font-weight: 600;
+      color: #121212;
+      margin: 0 0 20px 0;
+      padding-bottom: 10px;
+      border-bottom: 2px solid #F22F46;
+    }
+    
+    /* Email Template Styles */
+    .email-wrapper { background-color: #f4f4f4; padding: 40px 20px; }
+    .email-container { max-width: 600px; margin: 0 auto; background-color: #ffffff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
+    .logo-section { background-color: #ffffff; padding: 30px 40px 20px; text-align: center; }
+    .logo { display: inline-flex; align-items: center; gap: 8px; font-size: 24px; font-weight: 600; color: #F22F46; text-decoration: none; }
+    .logo-icon { width: 32px; height: 32px; background-color: #F22F46; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; color: white; font-weight: bold; font-size: 18px; }
+    .content-section { padding: 40px 40px 30px; background-color: #ffffff; }
+    .title { font-size: 20px; font-weight: 600; color: #121212; margin: 0 0 20px 0; }
+    .text { font-size: 14px; line-height: 1.6; color: #3C3C3C; margin: 0 0 16px 0; }
+    .code-box { background-color: #F8F8F8; border: 1px solid #E8E8E8; border-radius: 6px; padding: 24px; text-align: center; margin: 24px 0; }
+    .code { font-size: 36px; font-weight: 700; color: #121212; letter-spacing: 8px; font-family: 'Courier New', monospace; }
+    .code-label { font-size: 12px; color: #737373; margin-bottom: 12px; text-transform: uppercase; letter-spacing: 0.5px; }
+    .ip-info { font-size: 12px; color: #737373; font-style: italic; margin: 20px 0; }
+    .security-notice { background-color: #FFF9E6; border-left: 3px solid #FFB800; padding: 16px; margin: 24px 0; border-radius: 4px; }
+    .security-notice-title { font-size: 13px; font-weight: 600; color: #121212; margin: 0 0 8px 0; }
+    .bullet-list { margin: 12px 0; padding-left: 20px; }
+    .bullet-list li { font-size: 13px; color: #3C3C3C; margin: 6px 0; }
+    .interview-details { background-color: #F8F8F8; border: 1px solid #E8E8E8; border-radius: 6px; padding: 24px; margin: 24px 0; }
+    .detail-row { display: flex; margin: 12px 0; }
+    .detail-label { font-size: 13px; font-weight: 600; color: #737373; min-width: 120px; }
+    .detail-value { font-size: 14px; color: #121212; font-weight: 500; }
+    .button-container { text-align: center; margin: 30px 0; }
+    .button { display: inline-block; padding: 14px 32px; background-color: #F22F46; color: #ffffff; text-decoration: none; border-radius: 6px; font-size: 14px; font-weight: 600; }
+    .button:hover { background-color: #D91E36; }
+    .info-box { background-color: #E8F4FD; border-left: 3px solid #0091DA; padding: 16px; margin: 24px 0; border-radius: 4px; }
+    .info-box-text { font-size: 13px; color: #3C3C3C; margin: 0; line-height: 1.5; }
+    .footer-section { background-color: #F8F8F8; padding: 30px 40px; text-align: center; border-top: 1px solid #E8E8E8; }
+    .footer-text { font-size: 12px; color: #737373; margin: 4px 0; }
+    .footer-company { font-size: 12px; color: #121212; font-weight: 500; margin: 8px 0; }
+  </style>
+</head>
+<body>
+  <div class="preview-container">
+    <div class="preview-header">
+      <h1>🎨 AI-HRMS Email Templates</h1>
+      <p>Professional Twilio-style email designs for your HRMS</p>
+    </div>
+
+    <div class="templates-grid">
+      <!-- Template 1: Password Reset -->
+      <div class="template-section">
+        <h2 class="template-title">1. Password Reset Email</h2>
+        <div class="email-wrapper">
+          <div class="email-container">
+            <div class="logo-section">
+              <a href="#" class="logo">
+                <span class="logo-icon">🚀</span>
+                <span>AI-HRMS</span>
+              </a>
+            </div>
+            <div class="content-section">
+              <h1 class="title">Reset your password</h1>
+              <p class="text">You need to reset your password to continue using your AI-HRMS account. Enter the following code to reset your password:</p>
+              
+              <div class="code-box">
+                <div class="code-label">Verification Code</div>
+                <div class="code">LYPKAT</div>
+              </div>
+              
+              <p class="ip-info">The request for this access originated from IP address 36.255.86.240.</p>
+              
+              <div class="security-notice">
+                <p class="security-notice-title">In case you were not trying to access your AI-HRMS Account & are seeing this email, please follow the instructions below:</p>
+                <ul class="bullet-list">
+                  <li>Reset your password</li>
+                  <li>Check if any changes were made to your account & user settings. If yes, revert them immediately</li>
+                  <li>If you are unable to access your AI-HRMS Account then contact <a href="mailto:support@ai-hrms.com" style="color: #F22F46; text-decoration: none;">AI-HRMS Support</a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="footer-section">
+              <p class="footer-company">AI-HRMS, 101 Space Street, San Francisco, CA 94105</p>
+              <p class="footer-text">This is an automated message. Please do not reply.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Template 2: Interview Invitation -->
+      <div class="template-section">
+        <h2 class="template-title">2. Interview Invitation Email</h2>
+        <div class="email-wrapper">
+          <div class="email-container">
+            <div class="logo-section">
+              <a href="#" class="logo">
+                <span class="logo-icon">🚀</span>
+                <span>AI-HRMS</span>
+              </a>
+            </div>
+            <div class="content-section">
+              <h1 class="title">You're Invited to Interview!</h1>
+              <p class="text">Dear John Doe,</p>
+              <p class="text">We're excited to invite you for an interview for the <strong>Software Developer</strong> position at our company.</p>
+              
+              <div class="interview-details">
+                <div class="detail-row">
+                  <span class="detail-label">Position:</span>
+                  <span class="detail-value">Software Developer</span>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">Date:</span>
+                  <span class="detail-value">October 30, 2025</span>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">Time:</span>
+                  <span class="detail-value">2:00 PM - 3:00 PM (IST)</span>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">Type:</span>
+                  <span class="detail-value">Online Assessment</span>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">Duration:</span>
+                  <span class="detail-value">60 minutes</span>
+                </div>
+              </div>
+              
+              <div class="button-container">
+                <a href="#" class="button">Start Assessment</a>
+              </div>
+              
+              <div class="info-box">
+                <p class="info-box-text"><strong>Important:</strong> Please ensure you have a stable internet connection and complete the assessment in one sitting. The link will be active 10 minutes before the scheduled time.</p>
+              </div>
+              
+              <p class="text">We look forward to learning more about your skills and experience!</p>
+              <p class="text">Best regards,<br><strong>AI-HRMS Recruitment Team</strong></p>
+            </div>
+            <div class="footer-section">
+              <p class="footer-company">AI-HRMS Recruitment Team</p>
+              <p class="footer-text">AI-HRMS, 101 Space Street, San Francisco, CA 94105</p>
+              <p class="footer-text">This is an automated message. Please do not reply.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Template 3: Test Invitation -->
+      <div class="template-section">
+        <h2 class="template-title">3. Assessment Test Invitation</h2>
+        <div class="email-wrapper">
+          <div class="email-container">
+            <div class="logo-section">
+              <a href="#" class="logo">
+                <span class="logo-icon">🚀</span>
+                <span>AI-HRMS</span>
+              </a>
+            </div>
+            <div class="content-section">
+              <h1 class="title">Complete Your Assessment</h1>
+              <p class="text">Dear Candidate,</p>
+              <p class="text">Thank you for your interest in the <strong>Full Stack Developer</strong> position. As part of our recruitment process, we'd like you to complete an online assessment.</p>
+              
+              <div class="interview-details">
+                <div class="detail-row">
+                  <span class="detail-label">Assessment Type:</span>
+                  <span class="detail-value">Technical + Communication</span>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">Sections:</span>
+                  <span class="detail-value">Aptitude, Coding, Communication</span>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">Total Duration:</span>
+                  <span class="detail-value">90 minutes</span>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">Valid Until:</span>
+                  <span class="detail-value">November 5, 2025</span>
+                </div>
+              </div>
+              
+              <div class="button-container">
+                <a href="#" class="button">Begin Assessment</a>
+              </div>
+              
+              <div class="info-box">
+                <p class="info-box-text"><strong>Before you start:</strong></p>
+                <ul class="bullet-list" style="margin-top: 8px;">
+                  <li>Ensure you have 90 minutes of uninterrupted time</li>
+                  <li>Use a desktop or laptop (mobile not recommended)</li>
+                  <li>Test your webcam and microphone</li>
+                  <li>Close all other applications and browser tabs</li>
+                </ul>
+              </div>
+              
+              <p class="text">Good luck with your assessment!</p>
+            </div>
+            <div class="footer-section">
+              <p class="footer-company">AI-HRMS Recruitment Team</p>
+              <p class="footer-text">AI-HRMS, 101 Space Street, San Francisco, CA 94105</p>
+              <p class="footer-text">This is an automated message. Please do not reply.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="text-align: center; padding: 40px 20px; background: white; border-radius: 12px; margin-top: 40px;">
+      <h2 style="color: #121212; margin: 0 0 16px 0;">✅ Templates Ready to Use!</h2>
+      <p style="color: #737373; font-size: 14px; margin: 0;">Configure your email settings in <code style="background: #f8f8f8; padding: 4px 8px; border-radius: 4px;">.env</code> file and start sending professional emails.</p>
+      <p style="color: #737373; font-size: 14px; margin: 16px 0 0 0;">See <strong>EMAIL_SETUP_GUIDE.md</strong> for detailed setup instructions.</p>
+    </div>
+  </div>
+</body>
+</html>
